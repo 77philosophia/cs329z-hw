@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  /* 石墨色系（深色导航/侧栏） */
+  --color-graphite-950: #14161b;
+  --color-graphite-900: #1c1f26;
+  --color-graphite-850: #21252e;
+  --color-graphite-800: #262a33;
+  --color-graphite-700: #333845;
+  --color-graphite-600: #454b5a;
+  --color-graphite-500: #5c6373;
+  --color-graphite-400: #878e9e;
+  --color-graphite-300: #b4bac6;
+  --color-graphite-200: #d7dae1;
+  --color-graphite-100: #e8eaee;
+
+  /* 工作区与面板 */
+  --color-workspace: #f4f5f7;
+  --color-panel: #ffffff;
+  --color-line: #e2e4e9;
+
+  /* 状态色（克制四档） */
+  --color-status-running: #2563eb; /* 蓝：运行中 */
+  --color-status-pass: #16a34a;    /* 绿：通过 */
+  --color-status-warn: #d97706;    /* 琥珀：需人工介入 */
+  --color-status-fail: #dc2626;    /* 红：失败 */
+
+  --font-sans: "Inter", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  @apply bg-workspace text-graphite-800 antialiased;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* 数字/ID/时间戳等宽对齐 */
+.tnum {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 细滚动条（工业工作站质感） */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-graphite-300) transparent;
+}
