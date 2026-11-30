@@ -1,0 +1,20 @@
+{
+    "task": {
+        "path": "tasks/humaneval-0"
+    },
+    "trial_name": "humaneval-0__imbXkcu",
+    "trials_dir": "writeup/3_run_example_tasks/artifacts/humaneval-agent",
+    "agent_setup_timeout_multiplier": 4.0,
+    "agent": {
+        "name": "pinned_agent:MiniSweAgent",
+        "model_name": "deepseek/deepseek-chat",
+        "extra_allowed_hosts": [
+            "api.deepseek.com"
+        ],
+        "env": {
+            "UV_DEFAULT_INDEX": "https://pypi.tuna.tsinghua.edu.cn/simple",
+            "UV_INDEX_URL": "https://pypi.tuna.tsinghua.edu.cn/simple"
+        }
+    },
+    "job_id": "cba2aa3b-194b-4e89-abfd-3c3e30ee8897"
+}

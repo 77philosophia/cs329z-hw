@@ -1,0 +1,11 @@
+{
+  "results": [
+    {
+      "trial_name": "model-extraction-relu-logits__8evRcRW",
+      "summary": null,
+      "checks": {},
+      "cost_usd": null,
+      "error": "Analyze trial failed with RuntimeError: Docker compose command failed for environment analyze-model-extraction-relu-logits__8evRcRW. Command: docker compose --project-name analyze-model-extraction-relu-lo__qds9zn6__env --project-directory /tmp/harbor-analyze-u6ahjsts/analyze-model-extraction-relu-logits__8evRcRW/environment -f /tmp/tmpth4zs3nf/analyze-model-extraction-relu-lo__QDS9zn6__env-docker-compose-resources.json -f /mnt/newdisk/Project/lerobot相关/cs329z/lecture5-frameworks/assignment2-evals/.venv/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-prebuilt.yaml -f /tmp/tmpcisd7aaa/docker-compose-mounts.json up --detach --wait. Return code: 1. Stdout:  main Pulling \n main Error Get \"https://registry-1.docker.io/v2/\": net/http: request canceled while waiting for connection (Client.Timeout exceeded while awaiting headers)\nError response from daemon: Get \"https://registry-1.docker.io/v2/\": net/http: request canceled while waiting for connection (Client.Timeout exceeded while awaiting headers)\n. Stderr: None. \nTrial artifacts: /mnt/newdisk/Project/lerobot相关/cs329z/lecture5-frameworks/assignment2-evals/writeup/3_run_example_tasks/artifacts/2026-11-30__16-55-35/analyze-model-extraction-relu-lo__QDS9zn6"
+    }
+  ]
+}

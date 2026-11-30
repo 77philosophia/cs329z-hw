@@ -1,0 +1,14 @@
+{
+    "jobs_dir": "/mnt/newdisk/Project/lerobot相关/cs329z/lecture5-frameworks/assignment2-evals/writeup/3_run_example_tasks/artifacts",
+    "agents": [
+        {
+            "name": "claude-code",
+            "model_name": "haiku"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "/tmp/harbor-analyze-u6ahjsts/analyze-model-extraction-relu-logits__8evRcRW"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "/tmp/harbor-analyze-u6ahjsts/analyze-model-extraction-relu-logits__8evRcRW"
+    },
+    "trial_name": "analyze-model-extraction-relu-lo__QDS9zn6",
+    "trials_dir": "/mnt/newdisk/Project/lerobot相关/cs329z/lecture5-frameworks/assignment2-evals/writeup/3_run_example_tasks/artifacts/2026-11-30__16-55-35",
+    "agent": {
+        "name": "claude-code",
+        "model_name": "haiku"
+    },
+    "job_id": "bb9e9ebc-6fe9-4930-a34e-a15837e6eabb"
+}

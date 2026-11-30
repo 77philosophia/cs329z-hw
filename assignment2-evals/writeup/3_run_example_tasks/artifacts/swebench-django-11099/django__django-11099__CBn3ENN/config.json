@@ -1,0 +1,18 @@
+{
+    "task": {
+        "path": "tasks/django__django-11099"
+    },
+    "trial_name": "django__django-11099__CBn3ENN",
+    "trials_dir": "writeup/3_run_example_tasks/artifacts/swebench-django-11099",
+    "verifier_timeout_multiplier": 2.0,
+    "agent_setup_timeout_multiplier": 4.0,
+    "agent": {
+        "import_path": "pinned_agent:MiniSweAgent",
+        "model_name": "deepseek/deepseek-chat",
+        "env": {
+            "UV_DEFAULT_INDEX": "https://pypi.tuna.tsinghua.edu.cn/simple",
+            "UV_INDEX_URL": "https://pypi.tuna.tsinghua.edu.cn/simple"
+        }
+    },
+    "job_id": "d2aa2db9-cb70-4e89-9250-40018c411e39"
+}

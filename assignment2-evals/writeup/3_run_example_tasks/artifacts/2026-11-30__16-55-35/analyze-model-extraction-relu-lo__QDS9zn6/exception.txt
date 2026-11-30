@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/mnt/newdisk/Project/lerobot相关/cs329z/lecture5-frameworks/assignment2-evals/.venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 350, in run
+    await self._prepare()
+  File "/mnt/newdisk/Project/lerobot相关/cs329z/lecture5-frameworks/assignment2-evals/.venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 379, in _prepare
+    await self._setup_agent_environment()
+  File "/mnt/newdisk/Project/lerobot相关/cs329z/lecture5-frameworks/assignment2-evals/.venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1097, in _setup_agent_environment
+    await self._start_agent_environment()
+  File "/mnt/newdisk/Project/lerobot相关/cs329z/lecture5-frameworks/assignment2-evals/.venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1103, in _start_agent_environment
+    await asyncio.wait_for(
+  File "/home/jacobi/.local/share/uv/python/cpython-3.12.12-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/mnt/newdisk/Project/lerobot相关/cs329z/lecture5-frameworks/assignment2-evals/.venv/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 882, in start
+    await self._run_docker_compose_command(["up", "--detach", "--wait"])
+  File "/mnt/newdisk/Project/lerobot相关/cs329z/lecture5-frameworks/assignment2-evals/.venv/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 631, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment analyze-model-extraction-relu-logits__8evRcRW. Command: docker compose --project-name analyze-model-extraction-relu-lo__qds9zn6__env --project-directory /tmp/harbor-analyze-u6ahjsts/analyze-model-extraction-relu-logits__8evRcRW/environment -f /tmp/tmpth4zs3nf/analyze-model-extraction-relu-lo__QDS9zn6__env-docker-compose-resources.json -f /mnt/newdisk/Project/lerobot相关/cs329z/lecture5-frameworks/assignment2-evals/.venv/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-prebuilt.yaml -f /tmp/tmpcisd7aaa/docker-compose-mounts.json up --detach --wait. Return code: 1. Stdout:  main Pulling 
+ main Error Get "https://registry-1.docker.io/v2/": net/http: request canceled while waiting for connection (Client.Timeout exceeded while awaiting headers)
+Error response from daemon: Get "https://registry-1.docker.io/v2/": net/http: request canceled while waiting for connection (Client.Timeout exceeded while awaiting headers)
+. Stderr: None. 

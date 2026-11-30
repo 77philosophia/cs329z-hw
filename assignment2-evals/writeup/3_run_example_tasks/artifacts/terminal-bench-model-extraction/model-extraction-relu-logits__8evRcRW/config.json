@@ -1,0 +1,17 @@
+{
+    "task": {
+        "path": "tasks/model-extraction-relu-logits"
+    },
+    "trial_name": "model-extraction-relu-logits__8evRcRW",
+    "trials_dir": "writeup/3_run_example_tasks/artifacts/terminal-bench-model-extraction",
+    "agent_setup_timeout_multiplier": 3.0,
+    "agent": {
+        "name": "pinned_agent:MiniSweAgent",
+        "model_name": "deepseek/deepseek-chat"
+    },
+    "environment": {
+        "type": "docker",
+        "force_build": true
+    },
+    "job_id": "ef1c90ec-d3aa-4a56-85ee-20cbe6e2d307"
+}
